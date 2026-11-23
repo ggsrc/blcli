@@ -17,7 +17,7 @@ Terraform, Kubernetes, and GitOps from one `args.yaml` and a self-describing tem
 </div>
 
 <!-- ADOPTION:START -->
-**Adoption snapshot (2026-11-16):** 12 release downloads · 4 GitHub stars · latest `v0.1.3` · [Releases](https://github.com/ggsrc/blcli/releases)
+**Adoption snapshot (2026-11-23):** 12 release downloads · 4 GitHub stars · latest `v0.1.3` · [Releases](https://github.com/ggsrc/blcli/releases)
 <!-- ADOPTION:END -->
 
 ---
