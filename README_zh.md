@@ -19,7 +19,7 @@
 </div>
 
 <!-- ADOPTION:START -->
-**采用情况（2026-11-23）：** 12 次 Release 下载 · 4 GitHub Stars · 最新版本 `v0.1.3` · [Releases](https://github.com/ggsrc/blcli/releases)
+**采用情况（2026-11-30）：** 12 次 Release 下载 · 4 GitHub Stars · 最新版本 `v0.1.3` · [Releases](https://github.com/ggsrc/blcli/releases)
 <!-- ADOPTION:END -->
 
 ---
